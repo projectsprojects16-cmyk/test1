@@ -1,0 +1,31 @@
+{
+  "id": "stpl-cms-pwa",
+  "name": "STPL Complaint Management System",
+  "short_name": "STPL CMS",
+  "description": "Service Tyre Private Limited - Complaint Management System with Google Drive Integration",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#450A0A",
+  "theme_color": "#7F1D1D",
+  "orientation": "portrait-primary",
+  "scope": ".",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "screenshots": [],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
